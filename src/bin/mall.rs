@@ -5,10 +5,10 @@ fn main() {
     println!("Result p1: {}", p_one());
 }
 
-fn p_one(line: &str) -> usize {
+fn p_one() -> usize {
   0
 }
 
-fn p_two(line: &str) -> usize {
+fn p_two() -> usize {
   0
 }
