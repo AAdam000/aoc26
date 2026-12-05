@@ -57,9 +57,8 @@ fn p_two() -> i32 {
         tested.insert(current);
         for i in lines.split(' ') {
             let temp = update_num(current, i.to_string());
-            if !tested.contains(&temp) && temp < 10000 {
+            if temp < 10000 && tested.insert(temp) {
                 untested.push(temp);
-                tested.insert(temp);
             }
         }
     }
